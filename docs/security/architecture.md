@@ -66,5 +66,6 @@ Cryptography only helps when the primitives and the key handling are implemented
 ## See also
 
 - [Security policy](../../SECURITY.md) for how to report an issue
+- [Incident report, 18 December 2026](incident-2026-12-18.md) for the disclosure of account email addresses in member lists
 - [Incident report, 14 June 2026](incident-2026-06-14.md) for a resolved administrative-access incident
 - [About](../about.md) for what personal data may be logged

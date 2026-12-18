@@ -37,6 +37,7 @@ The short path for a new player is [Getting started](getting-started.md).
 | --- | --- |
 | [Security policy](../SECURITY.md) | How to report a vulnerability |
 | [Security architecture](security/architecture.md) | Authentication, encryption, and transport |
+| [Incident report (18 December 2026)](security/incident-2026-12-18.md) | Email disclosure in server member lists |
 | [Incident report (14 June 2026)](security/incident-2026-06-14.md) | Resolved administrative-access incident |
 | [Community rules](../CODE_OF_CONDUCT.md) | What is allowed on GameSeek |
 | [Contributing](../CONTRIBUTING.md) | How to report bugs and work on the project |

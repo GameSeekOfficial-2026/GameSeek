@@ -27,7 +27,9 @@ The platform uses layered controls:
 
 The design is described in [Security architecture](docs/security/architecture.md).
 
-## Past incident
+## Past incidents
+
+On 18 December 2026, we confirmed that server member lists exposed account email addresses. We removed the field from both member list formats that day. Read the [18 December incident report](docs/security/incident-2026-12-18.md) for the scope, evidence and guidance for users.
 
 On 13 June 2026 an unauthorized request reached an administrative endpoint and returned a limited list of administrative usernames and email addresses. Password hashes, secrets, payment data, and session tokens were not in that export. The issue was closed on 14 June 2026.
 
